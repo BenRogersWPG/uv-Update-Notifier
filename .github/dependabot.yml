@@ -18,6 +18,8 @@ updates:
     cooldown:
       # Default cooldown for any dependency without a more specific SemVer-level rule below (falls back to 3 days if you omit this entirely).
       default-days: 5
+    assignees:
+      - "BenRogersWPG"      
     # Remove this once newspaper4k supports python-dateutil 4.x.
     ignore:
       - dependency-name: "python-dateutil"
