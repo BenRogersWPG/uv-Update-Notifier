@@ -14,7 +14,7 @@ base = [
 ]
 gm = [
     "gtts==2.5.4",
-    "packaging==26.3",
+    "packaging==26.4",
     "python-dateutil==2.9.0.post0",
     "newspaper4k==0.9.6.1",
     "pillow==13.0.0",
@@ -47,13 +47,13 @@ tbwp = [
     "requests==2.34.2",
     "pysocks==1.7.1",
     "pycparser==3.12",
-    "packaging==26.3",
+    "packaging==26.4",
     "cryptography==50.0.2",
 ]
 wm = [
     "PyGithub==2.10.0",
     "selenium==4.54.0",
-    "packaging==26.3",
+    "packaging==26.4",
     "beautifulsoup4==4.15.0",
     "pysocks==1.7.1",
     "pycparser==3.12",
