@@ -463,15 +463,15 @@ wheels = [
 
 [[package]]
 name = "eyed3"
-version = "0.9.9"
+version = "0.9.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "deprecation" },
     { name = "filetype" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/aa/5873b98fa5f570724a65757987c155dea68d27f0acae17da1b1ffc8cd0d2/eyed3-0.9.9.tar.gz", hash = "sha256:a8affaae19384aca66f6efef3babd705042a76e546f08e886f5f28691ac62a3b", size = 216352, upload-time = "2025-11-16T16:08:38.134Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/96/4199a6fabcc16cd960d2b9ae403be2450a37b87ac700b2ed463b9c0df896/eyed3-0.9.10.tar.gz", hash = "sha256:829e92f22789259ebf91421374ae61033a03b8b2c4534d6d1b1d056059067dd1", size = 220727, upload-time = "2026-12-04T06:00:00.167Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/96/7f/b5b1b4c21dcb1eb1cc0d5a6d5d1eccc680fce7229d7ecd7719cbc1365495/eyed3-0.9.9-py3-none-any.whl", hash = "sha256:84c576c60c3e66b1be3d5c9ce942b690977692b91a19e4f55871f2956afc388c", size = 140397, upload-time = "2025-11-16T16:08:34.066Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/cd/4eaa8aeae69e75170fe2412971569ac566044e6263fad7461115e4c80598/eyed3-0.9.10-py3-none-any.whl", hash = "sha256:a836221b7335a0a358cc3b5d8c400f4f8eabab1fef31cc6eec4fa4071af961f6", size = 141439, upload-time = "2026-12-04T05:59:37.617Z" },
 ]
 
 [[package]]
@@ -1473,7 +1473,7 @@ bfg = [
 ]
 gm = [
     { name = "certifi", specifier = "==2026.11.20" },
-    { name = "eyed3", specifier = "==0.9.9" },
+    { name = "eyed3", specifier = "==0.9.10" },
     { name = "filelock", specifier = "==4.3.3" },
     { name = "gtts", specifier = "==2.5.4" },
     { name = "lxml", specifier = "==6.2.1" },
