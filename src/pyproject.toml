@@ -21,7 +21,7 @@ gm = [
     "tldextract==5.4.0",
     "filelock==4.7.0",
     "lxml==6.2.1",
-    "lxml-html-clean==0.4.7",
+    "lxml-html-clean==0.4.8",
     "PyYAML==6.0.3",
     "certifi==2026.11.20",
     "eyed3==0.9.11",
